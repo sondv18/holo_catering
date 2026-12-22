@@ -27,6 +27,6 @@ Không thu phí tháng, không giới hạn số tiệc. Tải về là dùng.
 💾 Tự động sao lưu mỗi ngày, khôi phục bằng file sao lưu.
 ━━━━━━━━━━━━━━
 🛠️ Muốn thêm tính năng? Tải mã nguồn về, mở bằng công cụ lập trình AI bạn thích, mô tả bằng tiếng Việt điều bạn cần, ví dụ: thêm mẫu thực đơn cỗ cưới, cỗ giỗ để báo giá nhanh hơn; hay thêm danh sách dụng cụ mang theo, đếm lại khi thu về. Mã nguồn mở theo giấy phép GPL-3.0.
-👉 Tải về và xem hướng dẫn: https://github.com/sondv18/holo_catering/releases (bộ cài CateringHoloAI-0.1.0-Setup.exe)
+👉 Tải về và xem hướng dẫn: https://github.com/sondv18/holo_catering/releases (bộ cài CateringHoloAI-0.1.1-Setup.exe)
 Bên bạn đang ghi lịch cỗ, số mâm, tiền cọc bằng sổ tay hay Excel, thấy cần thêm tính năng gì? Bình luận bên dưới nhé 👇
 #PhanMemNauCo #TiecLuuDong #NauCoTaiNha #QuanLyTiec #MienPhi #MaNguonMo #VibeCode #HOLOCatering
