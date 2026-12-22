@@ -575,4 +575,15 @@ export const EN: Record<string, string> = {
   'Người dùng không tồn tại': 'User not found',
   'Không khóa được tài khoản chủ cơ sở': 'The owner account can\'t be disabled',
   'Tài khoản không tồn tại': 'Account not found',
+  'Sao lưu': 'Backup',
+  // Sao lưu: Excel đơn hàng hằng ngày
+  'Đã bật xuất Excel đơn hàng hằng ngày': 'Daily order Excel export turned on',
+  'Đã tắt xuất Excel đơn hàng hằng ngày': 'Daily order Excel export turned off',
+  'Excel đơn hàng hằng ngày': 'Daily order Excel',
+  'Xuất Excel danh sách đơn hàng mỗi ngày': 'Export the order list to Excel every day',
+  'Sau mỗi ngày, tự lưu file Excel các tiệc diễn ra trong ngày (kèm thực đơn) và các phiếu thu trong ngày cạnh bản sao lưu. Giữ {n} bản gần nhất. Mở được bằng Excel hoặc Google Sheets mà không cần phần mềm.': "After each day, an Excel file of the events held that day (with their menus) and that day's receipts is saved next to the backups. The latest {n} files are kept. It opens in Excel or Google Sheets without this software.",
+  'Chưa có file nào. File của một ngày được tạo sau khi ngày đó kết thúc (ngày không có đơn thì không tạo file).': "No files yet. A day's file is created after that day ends (no file is created for a day without orders).",
+  'Tải về': 'Download',
+  'Tên file không hợp lệ': 'Invalid file name',
+  'File không tồn tại': 'File does not exist',
 };
