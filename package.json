@@ -1,6 +1,6 @@
 {
   "name": "holo-catering",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "HOLO Catering - quản lý nấu cỗ, tiệc lưu động: lịch tiệc, báo giá, hợp đồng, cọc, chốt số lượng, định mức nguyên liệu, phân công bếp đội xe, quyết toán, lãi từng tiệc; chạy trên máy hoặc trên VPS",
