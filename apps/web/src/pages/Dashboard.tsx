@@ -35,7 +35,7 @@ export default function Dashboard() {
         <Loading />
       ) : (
         <div className="space-y-4">
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" data-tour="dash-stats">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4" data-tour="dash-stats">
             <Stat label={t('Đang báo giá')} value={d.counts.quote} />
             <Stat label={t('Đã ký hợp đồng')} value={d.counts.contract} />
             <Stat label={t('Đã chốt số lượng')} value={d.counts.confirmed} />
