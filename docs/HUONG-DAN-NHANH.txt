@@ -1,0 +1,37 @@
+HOLO Catering - HƯỚNG DẪN NHANH (bản chạy trên máy Windows)
+==========================================================
+
+1. KHỞI ĐỘNG
+   - Bấm biểu tượng "HOLO Catering" trên màn hình. Cửa sổ ứng dụng tự mở.
+   - Biểu tượng nhỏ ở khay hệ thống (góc phải thanh tác vụ): bấm đúp để mở lại
+     cửa sổ; chuột phải để Sao lưu ngay / Mở thư mục dữ liệu / Thoát.
+   - Muốn dùng Chrome: chuột phải biểu tượng khay > Mở bằng trình duyệt (hoặc
+     Sao chép địa chỉ rồi dán vào trình duyệt). Chỉ mở được trên chính máy này;
+     điện thoại, máy tính bảng của đội cùng dùng thì bật truy cập qua Wi-Fi
+     (mạng LAN), hoặc cài bản máy chủ (VPS), xem docs/04-cai-dat-vps.md.
+   - Lần đầu: tạo tài khoản chủ cơ sở.
+
+2. BẮT ĐẦU
+   - Cài đặt > Cơ sở: tên, địa chỉ, số điện thoại, tài khoản ngân hàng (để in
+     mã QR chuyển khoản trên báo giá); Quy định nhận tiệc: số khách mỗi mâm,
+     tỷ lệ cọc, hạn chốt số lượng, số mâm tối đa một ngày.
+   - Thực đơn: khai báo nguyên liệu (giá nhập, hao hụt), nhóm món, món (giá
+     một phần trên mâm) và định mức nguyên liệu cho một phần.
+   - Bếp, đội, xe: khai báo bếp, đội phục vụ, xe chở kèm chi phí mỗi tiệc.
+   - Nhân viên: tạo tài khoản cho quản lý, kinh doanh, bếp, đội phục vụ, kế toán.
+   - Vận hành một tiệc: Tiệc > Nhận tiệc mới > in báo giá > thu cọc > Ký hợp
+     đồng > phân công bếp, đội, xe > Chốt số lượng trước hạn > Mua nguyên liệu
+     > cập nhật các bước khi làm tiệc, ghi mâm phát sinh > Nghiệm thu > ghi chi
+     phí > Quyết toán. Xem Lịch tiệc để tránh trùng lịch.
+   - Cuối ngày: Báo cáo > Đối soát cuối ngày, đếm tiền mặt và lưu.
+
+3. DỮ LIỆU & SAO LƯU
+   - Dữ liệu nằm ở %LOCALAPPDATA%\CateringHoloAI\data (bản portable: thư mục
+     data cạnh CateringHoloAI.exe).
+   - Tự sao lưu mỗi ngày và mỗi lần thoát, vào thư mục data\backups.
+   - Khi chuyển sang máy khác: chép nguyên thư mục data (gồm cả file secret.key).
+
+4. GỠ CÀI ĐẶT
+   - Bộ cài hỏi có xóa dữ liệu không. Chọn Không nếu sẽ cài lại.
+
+Mã nguồn và giấy phép: GPL-3.0-or-later, xem LICENSE.txt và README.

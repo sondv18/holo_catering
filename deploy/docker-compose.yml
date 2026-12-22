@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# HOLO Catering chạy trên VPS: Caddy (HTTPS tự động) -> HOLO Catering. Cấu hình trong file .env cạnh file này.
+# Chạy:      docker compose up -d
+# Mã khởi tạo lần đầu:  docker compose logs app   (hoặc: cat data/setup-token.txt)
+# Cập nhật:  docker compose pull && docker compose up -d
+services:
+  app:
+    image: ${CA_IMAGE:-ghcr.io/sondv18/holo_catering}:${CA_VERSION:-latest}
+    restart: unless-stopped
+    environment:
+      CA_PUBLIC_HOSTS: ${CA_DOMAIN:?Khai báo CA_DOMAIN trong file .env}
+      # Khóa mã hóa thông tin bí mật. Giữ cố định, sao lưu riêng.
+      CA_SECRET: ${CA_SECRET:?Khai báo CA_SECRET trong file .env}
+      CA_BACKUP_DIR: /backup
+      CA_BACKUP_KEEP: ${CA_BACKUP_KEEP:-14}
+      TZ: ${TZ:-Asia/Ho_Chi_Minh}
+    volumes:
+      - ./data:/data
+      - ./backup:/backup
+    # Không mở cổng ra ngoài: chỉ Caddy truy cập qua mạng nội bộ Docker.
+    expose:
+      - "48380"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      CA_DOMAIN: ${CA_DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./caddy-data:/data
+      - ./caddy-config:/config
