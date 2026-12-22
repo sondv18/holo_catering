@@ -7,8 +7,8 @@ import { t } from '../lib/i18n.ts';
 import { fmtShort, fmtVnd } from '../lib/format.ts';
 import { Badge, cx } from './ui.tsx';
 
-export function StatusBadge({ status }: { status: EventStatus }) {
-  return <Badge color={EVENT_STATUS_COLORS[status]}>{t(EVENT_STATUS_LABELS[status])}</Badge>;
+export function StatusBadge({ status, className }: { status: EventStatus; className?: string }) {
+  return <Badge color={EVENT_STATUS_COLORS[status]} className={className}>{t(EVENT_STATUS_LABELS[status])}</Badge>;
 }
 
 export function Stat({ label, value, hint, tone }: { label: ReactNode; value: ReactNode; hint?: ReactNode; tone?: 'red' | 'emerald' | 'amber' }) {

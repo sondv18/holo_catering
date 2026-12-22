@@ -94,9 +94,9 @@ export default function Calendar() {
                             <span className="tabular-nums text-slate-500">{fmtHour(e.startAt)}</span>
                             <span className="truncate font-medium text-slate-800">{e.title}</span>
                           </div>
-                          <div className="mt-0.5 flex items-center justify-between gap-1">
-                            <span className="text-slate-500">{t('{n} mâm', { n: e.finalTables ?? e.tables })}</span>
-                            <StatusBadge status={e.status} />
+                          <div className="mt-0.5 flex flex-wrap items-center justify-between gap-1">
+                            <span className="whitespace-nowrap text-slate-500">{t('{n} mâm', { n: e.finalTables ?? e.tables })}</span>
+                            <StatusBadge status={e.status} className="whitespace-nowrap" />
                           </div>
                           {e.resources.length > 0 && <div className="truncate text-[11px] text-slate-500">{e.resources.join(', ')}</div>}
                         </Link>
