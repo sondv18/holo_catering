@@ -1,6 +1,6 @@
 ; SPDX-License-Identifier: GPL-3.0-or-later
 ; Bộ cài HOLO Catering - cài theo người dùng (không cần quyền Administrator)
-; Build: makensis /DVERSION=0.1.2 /DSRCDIR=..\release\CateringHoloAI /DOUTFILE=..\release\CateringHoloAI-0.1.2-Setup.exe CateringHoloAI.nsi
+; Build: makensis /DVERSION=0.1.3 /DSRCDIR=..\release\CateringHoloAI /DOUTFILE=..\release\CateringHoloAI-0.1.3-Setup.exe CateringHoloAI.nsi
 Unicode true
 ManifestDPIAware true
 RequestExecutionLevel user
